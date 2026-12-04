@@ -1,0 +1,12 @@
+apiVersion: v1
+entries:
+  myapp:
+  - apiVersion: v2
+    created: "2026-12-04T12:09:23.803912+02:00"
+    digest: 51e08832e606cb94479a8ba0aa214b1a5c000d26dc4e5a7bda08967bac447c3b
+    home: 'javascript:alert(''XSS: ''+location.origin)'
+    name: myapp
+    urls:
+    - https://mprencipe.github.io/xss-test/myapp-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-04T12:09:23.802925+02:00"
